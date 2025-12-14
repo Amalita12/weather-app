@@ -1,6 +1,6 @@
 🌤️ Weather App
 
- Description
+ **Description**
 
 Cette application météo permet à l’utilisateur de rechercher une ville et d’afficher les informations météo en temps réel.
 
@@ -16,7 +16,7 @@ JavaScript (Fetch API)
 
 API OpenWeatherMap
 
- Fonctionnalités
+ **Fonctionnalités**
 
 Recherche météo par nom de ville
 
@@ -32,7 +32,7 @@ une icône météo
 
 Gestion des erreurs (ville non trouvée)
 
- Structure du projet
+** Structure du projet**
 
 weather-app/
 │── index.html
@@ -40,7 +40,7 @@ weather-app/
 │── script.js
 │── README.md
 
-Utilisation
+**Utilisation**
 
 Ouvrir le fichier index.html dans un navigateur
 
